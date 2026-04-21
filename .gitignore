@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+data/*.jsonl
+uploads/*
+
+!data/.gitkeep
+!uploads/.gitkeep

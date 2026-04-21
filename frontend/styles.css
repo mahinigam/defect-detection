@@ -1,0 +1,117 @@
+:root {
+  color-scheme: light;
+  font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+  background: radial-gradient(circle at top, #f8efe4, #f3e2c2 60%, #f1d6a8);
+  color: #1f1b16;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 24px 96px;
+}
+
+.app {
+  display: grid;
+  gap: 24px;
+}
+
+.hero {
+  background: #1f1b16;
+  color: #f5e9d6;
+  padding: 32px;
+  border-radius: 24px;
+  box-shadow: 0 18px 40px rgba(31, 27, 22, 0.25);
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 40px;
+}
+
+.hero p {
+  margin: 0;
+  font-size: 16px;
+  max-width: 680px;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.88);
+  padding: 24px;
+  border-radius: 20px;
+  box-shadow: 0 12px 28px rgba(31, 27, 22, 0.12);
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+  align-items: center;
+}
+
+input[type="file"],
+input[type="text"] {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #c9b69a;
+  background: #fffaf2;
+}
+
+button {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #e09654;
+  color: #1f1b16;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 16px rgba(224, 150, 84, 0.35);
+}
+
+.result {
+  margin-top: 12px;
+  padding: 12px;
+  background: #fff0d8;
+  border-radius: 12px;
+}
+
+.log-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #e6d6bc;
+}
+
+.status {
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  #root {
+    padding: 32px 16px 64px;
+  }
+
+  .hero {
+    padding: 24px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
