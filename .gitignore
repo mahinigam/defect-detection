@@ -2,6 +2,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+*.pdf
 
 data/*.jsonl
 uploads/*
